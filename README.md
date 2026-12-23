@@ -1,0 +1,2 @@
+# Continuous-Deployment-Pipeline-for-Diabetic-Nephropathy-Using-Deep-Learning
+End-to-end Diabetic Nephropathy early-detection framework using a hybrid CNN-LSTM model on clinical biomarkers, served via a containerized React.js/FastAPI app. Automated with GitHub Actions, Jenkins, Docker, Kubernetes, and MLflow; monitored with Prometheus, Grafana, and drift detection for feedback loops and retraining.
